@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jom Belajar Kata Adjektif Tahun 4</title>
+
+  <style>
+    :root {
+      --biru: #1e88e5;
+      --kuning: #ffca28;
+      --hijau: #66bb6a;
+      --merah: #ef5350;
+      --ungu: #ab47bc;
+      --oren: #ff9800;
+      --putih: #ffffff;
+      --gelap: #263238;
+      --lembut: #f5f9ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Comic Sans MS", "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(180deg, #e3f2fd, #fffde7);
+      color: var(--gelap);
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #42a5f5, #7e57c2);
+      color: white;
+      padding: 35px 20px;
+      text-align: center;
+      border-bottom: 8px solid var(--kuning);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      text-shadow: 2px 2px #33333344;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 0;
+    }
+
+    nav {
+      background: #fff176;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    }
+
+    nav a {
+      display: inline-block;
+      margin: 5px;
+      padding: 9px 14px;
+      background: white;
+      color: #1565c0;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 2px solid #64b5f6;
+    }
+
+    nav a:hover {
+      background: #bbdefb;
+    }
+
+    section {
+      width: min(1100px, 94%);
+      margin: 25px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 25px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    }
+
+    h2 {
+      color: #1565c0;
+      border-left: 10px solid var(--kuning);
+      padding-left: 12px;
+    }
+
+    h3 {
+      color: #e65100;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.5fr 0.8fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .teacher {
+      background: #fff8e1;
+      border: 4px dashed #ffb300;
+      border-radius: 25px;
+      padding: 18px;
+      text-align: center;
+      font-size: 1.2rem;
+    }
+
+    .teacher .emoji {
+      font-size: 6rem;
+    }
+
+    .btn {
+      background: #1e88e5;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      margin: 5px;
+      font-size: 1rem;
+    }
+
+    .btn:hover {
+      background: #0d47a1;
+    }
+
+    .btn-green {
+      background: #43a047;
+    }
+
+    .btn-orange {
+      background: #fb8c00;
+    }
+
+    .btn-red {
+      background: #e53935;
+    }
+
+    .profile-card, .doa-card, .objective-card {
+      background: #e3f2fd;
+      border-left: 8px solid #42a5f5;
+      padding: 15px;
+      border-radius: 18px;
+      margin: 12px 0;
+    }
+
+    .doa-card {
+      background: #fffde7;
+      border-left-color: #fbc02d;
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    .nota-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 15px;
+    }
+
+    .nota-card {
+      border-radius: 20px;
+      padding: 16px;
+      color: #263238;
+      border: 3px solid #90caf9;
+      background: #f1f8ff;
+    }
+
+    .nota-card b {
+      color: #0d47a1;
+    }
+
+    .video-wrap {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 20px;
+      border: 5px solid #90caf9;
+    }
+
+    .video-wrap iframe {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      left: 0;
+      top: 0;
+    }
+
+    .control-box {
+      background: #e8f5e9;
+      border: 3px solid #81c784;
+      padding: 15px;
+      border-radius: 20px;
+      margin: 15px 0;
+      text-align: center;
+    }
+
+    .game-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .game-box {
+      background: #fffde7;
+      border: 3px solid #ffca28;
+      border-radius: 24px;
+      padding: 18px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.10);
+    }
+
+    .game-box:nth-child(even) {
+      background: #e8f5e9;
+      border-color: #81c784;
+    }
+
+    .game-box:nth-child(3n) {
+      background: #f3e5f5;
+      border-color: #ce93d8;
+    }
+
+    .word-btn, .choice-btn, .memory-card, .tf-btn {
+      background: white;
+      color: #1565c0;
+      border: 2px solid #64b5f6;
+      padding: 10px 14px;
+      margin: 6px;
+      border-radius: 15px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    .word-btn:hover, .choice-btn:hover, .memory-card:hover, .tf-btn:hover {
+      background: #e3f2fd;
+    }
+
+    .selected {
+      background: #c8e6c9 !important;
+      border-color: #2e7d32 !important;
+      color: #1b5e20 !important;
+    }
+
+    .wrong {
+      background: #ffcdd2 !important;
+      border-color: #c62828 !important;
+      color: #b71c1c !important;
+    }
+
+    .reward {
+      background: #e8f5e9;
+      border-left: 8px solid #43a047;
+      padding: 12px;
+      border-radius: 15px;
+      font-weight: bold;
+      margin-top: 10px;
+      min-height: 45px;
+    }
+
+    .sentence-output {
+      background: #e1f5fe;
+      border: 2px solid #29b6f6;
+      padding: 15px;
+      border-radius: 15px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    input, select {
+      padding: 10px;
+      border-radius: 12px;
+      border: 2px solid #90caf9;
+      font-size: 1rem;
+      margin: 5px;
+      max-width: 100%;
+    }
+
+    .drop-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+    }
+
+    .drop-zone {
+      min-height: 120px;
+      background: #e3f2fd;
+      border: 3px dashed #2196f3;
+      border-radius: 18px;
+      padding: 10px;
+    }
+
+    .drag-word {
+      display: inline-block;
+      background: #f8bbd0;
+      color: #880e4f;
+      padding: 10px 14px;
+      margin: 6px;
+      border-radius: 15px;
+      font-weight: bold;
+      cursor: grab;
+    }
+
+    .memory-board {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .memory-card {
+      min-height: 65px;
+      background: #d1c4e9;
+      color: #311b92;
+    }
+
+    .memory-card.matched {
+      background: #c8e6c9;
+      color: #1b5e20;
+      border-color: #4caf50;
+    }
+
+    .wheel-box {
+      background: conic-gradient(#ef5350, #ffca28, #66bb6a, #42a5f5, #ab47bc, #ff9800, #ef5350);
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      margin: 10px auto;
+      border: 8px solid white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+      text-shadow: 1px 1px #000;
+      transition: transform 1s;
+    }
+
+    .score-box {
+      background: #fff3e0;
+      border: 3px solid #ffb74d;
+      border-radius: 18px;
+      padding: 15px;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #1565c0;
+      color: white;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 750px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .memory-board {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header id="utama">
+  <h1>🌈 Jom Belajar Kata Adjektif Tahun 4 🌈</h1>
+  <p>Belajar sambil bermain dengan aktiviti interaktif yang menyeronokkan!</p>
+</header>
+
+<nav>
+  <a href="#utama">Utama</a>
+  <a href="#doa">Doa</a>
+  <a href="#profil">Profil</a>
+  <a href="#objektif">Objektif</a>
+  <a href="#nota">Nota</a>
+  <a href="#video">Video</a>
+  <a href="#permainan">Permainan</a>
+  <a href="#latihan">Latihan</a>
+  <a href="#kuiz">Kuiz</a>
+</nav>
+
+<section>
+  <div class="hero">
+    <div>
+      <h2>👋 Selamat Datang!</h2>
+      <p>
+        Laman web ini dibina untuk membantu murid Tahun 4 memahami
+        <b>kata adjektif</b> melalui nota ringkas, contoh ayat, video dan
+        pelbagai permainan interaktif.
+      </p>
+
+      <div class="control-box">
+        <b>🔎 Kawalan Aksesibiliti</b><br>
+        <button class="btn" onclick="ubahSaizTulisan(1)">A+</button>
+        <button class="btn" onclick="ubahSaizTulisan(-1)">A-</button>
+        <button class="btn btn-green" onclick="bacaNota()">🔊 Baca Nota</button>
+        <button class="btn btn-red" onclick="hentiBacaan()">⏹ Henti</button>
+      </div>
+    </div>
+
+    <div class="teacher">
+      <div class="emoji">👩‍🏫</div>
+      <b>Cikgu Maya berkata:</b>
+      <p>“Jom kenal kata adjektif! Kata adjektif menerangkan sifat sesuatu benda, orang, tempat atau keadaan.”</p>
+    </div>
+  </div>
+</section>
+
+<section id="doa">
+  <h2>🤲 Doa Sebelum Belajar</h2>
+  <div class="doa-card">
+    <p>
+      رَبِّ زِدْنِي عِلْمًا وَارْزُقْنِي فَهْمًا
+    </p>
+    <p>
+      <i>Rabbi zidni ilma warzuqni fahma.</i>
+    </p>
+    <p>
+      Maksudnya: “Ya Allah, tambahkanlah ilmuku dan kurniakanlah aku kefahaman.”
+    </p>
+  </div>
+</section>
+
+<section id="profil">
+  <h2>👤 Maklumat Pelajar</h2>
+  <div class="profile-card">
+    <p><b>Nama:</b> Nur Afifah binti Che Norhisam</p>
+    <p><b>Kod Kursus:</b> GAPD 1032</p>
+    <p><b>Nama Pensyarah:</b> Dr. Nofazilah binti Mohd Sajat</p>
+    <p><b>Tajuk:</b> Kata Adjektif Tahun 4</p>
+  </div>
+</section>
+
+<section id="objektif">
+  <h2>🎯 Objektif Pembelajaran</h2>
+  <div class="objective-card">
+    <ol>
+      <li>Murid dapat menyatakan maksud kata adjektif.</li>
+      <li>Murid dapat mengenal pasti kata adjektif dalam ayat.</li>
+      <li>Murid dapat mengelaskan kata adjektif mengikut jenisnya.</li>
+      <li>Murid dapat membina ayat mudah menggunakan kata adjektif.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="nota">
+  <h2>📘 Nota Kata Adjektif</h2>
+
+  <p id="teksNota">
+    Kata adjektif ialah perkataan yang digunakan untuk menerangkan sifat,
+    keadaan, warna, ukuran, bentuk, waktu, jarak, perasaan, cara dan pancaindera.
+    Contohnya, cantik, merah, besar, bulat, awal, dekat, gembira, laju dan wangi.
+  </p>
+
+  <div class="nota-grid">
+    <div class="nota-card">
+      <h3>1. Kata Adjektif Sifat</h3>
+      <p><b>Contoh:</b> baik, rajin, pandai, nakal</p>
+      <p>Ayat: Ali seorang murid yang <b>rajin</b>.</p>
+    </div>
+
+    <div class="nota-card">
+      <h3>2. Kata Adjektif Warna</h3>
+      <p><b>Contoh:</b> merah, biru, hijau, kuning</p>
+      <p>Ayat: Baju adik berwarna <b>merah</b>.</p>
+    </div>
+
+    <div class="nota-card">
+      <h3>3. Kata Adjektif Ukuran</h3>
+      <p><b>Contoh:</b> besar, kecil, tinggi, rendah</p>
+      <p>Ayat: Rumah itu sangat <b>besar</b>.</p>
+    </div>
+
+    <div class="nota-card">
+      <h3>4. Kata Adjektif Bentuk</h3>
+      <p><b>Contoh:</b> bulat, bujur, leper, segi empat</p>
+      <p>Ayat: Bola itu berbentuk <b>bulat</b>.</p>
+    </div>
+
+    <div class="nota-card">
+      <h3>5. Kata Adjektif Waktu</h3>
+      <p><b>Contoh:</b> awal, lewat, lama, segera</p>
+      <p>Ayat: Mereka datang <b>awal</b> ke sekolah.</p>
+    </div>
+
+    <div class="nota-card">
+      <h3>6. Kata Adjektif Jarak</h3>
+      <p><b>Contoh:</b> dekat, jauh, hampir, rapat</p>
+      <p>Ayat: Rumah saya <b>dekat</b> dengan sekolah.</p>
+    </div>
+
+    <div class="nota-card">
+      <h3>7. Kata Adjektif Perasaan</h3>
+      <p><b>Contoh:</b> gembira, sedih, takut, marah</p>
+      <p>Ayat: Adik berasa <b>gembira</b>.</p>
+    </div>
+
+    <div class="nota-card">
+      <h3>8. Kata Adjektif Cara</h3>
+      <p><b>Contoh:</b> laju, perlahan, cepat, lambat</p>
+      <p>Ayat: Kereta itu bergerak dengan <b>laju</b>.</p>
+    </div>
+
+    <div class="nota-card">
+      <h3>9. Kata Adjektif Pancaindera</h3>
+      <p><b>Contoh:</b> manis, masin, wangi, busuk</p>
+      <p>Ayat: Bunga itu berbau <b>wangi</b>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="video">
+  <h2>🎥 Video Pembelajaran</h2>
+  <p>Tonton video ini untuk memahami kata adjektif dengan lebih jelas.</p>
+
+  <div class="video-wrap">
+    <iframe src="https://www.youtube.com/embed/W_DqwyyYTvY"
+      title="Video Kata Adjektif"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<section id="permainan">
+  <h2>🎮 Permainan Interaktif Kata Adjektif</h2>
+  <p>Jom uji kefahaman kamu melalui permainan yang menyeronokkan!</p>
+
+  <div class="game-grid">
+
+    <!-- GAME 1 -->
+    <div class="game-box">
+      <h3>🎴 1. Kad Misteri</h3>
+      <p>Klik butang untuk melihat kata adjektif yang sesuai.</p>
+      <div class="sentence-output">
+        <p id="kadSoalan">Bunga ros itu sangat ______.</p>
+        <p id="kadJawapan"></p>
+      </div>
+      <button class="btn btn-orange" onclick="bukaKadMisteri()">Buka Kad</button>
+    </div>
+
+    <!-- GAME 2 -->
+    <div class="game-box">
+      <h3>👆 2. Klik Kata Adjektif</h3>
+      <p>Klik semua perkataan yang merupakan kata adjektif.</p>
+
+      <button class="word-btn adjClick" data-betul="true" onclick="pilihPerkataan(this)">cantik</button>
+      <button class="word-btn adjClick" data-betul="false" onclick="pilihPerkataan(this)">makan</button>
+      <button class="word-btn adjClick" data-betul="true" onclick="pilihPerkataan(this)">merah</button>
+      <button class="word-btn adjClick" data-betul="false" onclick="pilihPerkataan(this)">sekolah</button>
+      <button class="word-btn adjClick" data-betul="true" onclick="pilihPerkataan(this)">besar</button>
+      <button class="word-btn adjClick" data-betul="true" onclick="pilihPerkataan(this)">gembira</button>
+      <button class="word-btn adjClick" data-betul="false" onclick="pilihPerkataan(this)">berlari</button>
+      <button class="word-btn adjClick" data-betul="true" onclick="pilihPerkataan(this)">laju</button>
+
+      <br>
+      <button class="btn" onclick="semakKlikAdjektif()">Semak</button>
+      <p id="hasilKlikAdjektif" class="reward"></p>
+    </div>
+
+    <!-- GAME 3 -->
+    <div class="game-box">
+      <h3>🔗 3. Padankan Jenis</h3>
+      <p>Pilih jenis kata adjektif yang betul.</p>
+
+      <p>merah:
+        <select id="padan1">
+          <option value="">Pilih</option>
+          <option value="warna">Warna</option>
+          <option value="ukuran">Ukuran</option>
+          <option value="perasaan">Perasaan</option>
+        </select>
+      </p>
+
+      <p>tinggi:
+        <select id="padan2">
+          <option value="">Pilih</option>
+          <option value="bentuk">Bentuk</option>
+          <option value="ukuran">Ukuran</option>
+          <option value="warna">Warna</option>
+        </select>
+      </p>
+
+      <p>sedih:
+        <select id="padan3">
+          <option value="">Pilih</option>
+          <option value="perasaan">Perasaan</option>
+          <option value="cara">Cara</option>
+          <option value="warna">Warna</option>
+        </select>
+      </p>
+
+      <p>bulat:
+        <select id="padan4">
+          <option value="">Pilih</option>
+          <option value="bentuk">Bentuk</option>
+          <option value="jarak">Jarak</option>
+          <option value="waktu">Waktu</option>
+        </select>
+      </p>
+
+      <button class="btn" onclick="semakPadanan()">Semak Padanan</button>
+      <p id="hasilPadanan" class="reward"></p>
+    </div>
+
+    <!-- GAME 4 -->
+    <div class="game-box">
+      <h3>🧲 4. Seret dan Lepas</h3>
+      <p>Seret perkataan ke kumpulan yang betul.</p>
+
+      <div id="bankPerkataan">
+        <span class="drag-word" draggable="true" data-cat="warna" ondragstart="mulaSeret(event)">biru</span>
+        <span class="drag-word" draggable="true" data-cat="sifat" ondragstart="mulaSeret(event)">rajin</span>
+        <span class="drag-word" draggable="true" data-cat="ukuran" ondragstart="mulaSeret(event)">kecil</span>
+        <span class="drag-word" draggable="true" data-cat="perasaan" ondragstart="mulaSeret(event)">takut</span>
+        <span class="drag-word" draggable="true" data-cat="warna" ondragstart="mulaSeret(event)">kuning</span>
+        <span class="drag-word" draggable="true" data-cat="sifat" ondragstart="mulaSeret(event)">pandai</span>
+        <span class="drag-word" draggable="true" data-cat="ukuran" ondragstart="mulaSeret(event)">panjang</span>
+        <span class="drag-word" draggable="true" data-cat="perasaan" ondragstart="mulaSeret(event)">marah</span>
+      </div>
+
+      <div class="drop-container">
+        <div class="drop-zone" data-cat="warna" ondragover="benarLepas(event)" ondrop="lepasPerkataan(event)">
+          <b>Warna</b>
+        </div>
+        <div class="drop-zone" data-cat="sifat" ondragover="benarLepas(event)" ondrop="lepasPerkataan(event)">
+          <b>Sifat</b>
+        </div>
+        <div class="drop-zone" data-cat="ukuran" ondragover="benarLepas(event)" ondrop="lepasPerkataan(event)">
+          <b>Ukuran</b>
+        </div>
+        <div class="drop-zone" data-cat="perasaan" ondragover="benarLepas(event)" ondrop="lepasPerkataan(event)">
+          <b>Perasaan</b>
+        </div>
+      </div>
+
+      <button class="btn" onclick="semakSeretLepas()">Semak</button>
+      <p id="hasilSeretLepas" class="reward"></p>
+    </div>
+
+    <!-- GAME 5 -->
+    <div class="game-box">
+      <h3>🧠 5. Memori Kata Adjektif</h3>
+      <p>Cari pasangan kata adjektif dengan jenisnya.</p>
+      <div id="memoryBoard" class="memory-board"></div>
+      <button class="btn btn-orange" onclick="ciptaMemory()">Mula Semula</button>
+      <p id="hasilMemory" class="reward"></p>
+    </div>
+
+    <!-- GAME 6 -->
+    <div class="game-box">
+      <h3>🎡 6. Roda Cabaran</h3>
+      <p>Klik roda untuk soalan cabaran rawak.</p>
+
+      <div id="roda" class="wheel-box">PUTAR</div>
+
+      <button class="btn btn-orange" onclick="putarCabaran()">Putar Roda</button>
+      <div class="sentence-output">
+        <p id="soalanCabaran">Tekan butang untuk mula.</p>
+        <p id="jawapanCabaran"></p>
+      </div>
+      <button class="btn" onclick="lihatJawapanCabaran()">Lihat Jawapan</button>
+    </div>
+
+    <!-- GAME 7 -->
+    <div class="game-box">
+      <h3>✍️ 7. Bina Ayat</h3>
+      <p>Pilih kata nama dan kata adjektif.</p>
+
+      <select id="kataNama">
+        <option value="Bunga itu">Bunga itu</option>
+        <option value="Rumah itu">Rumah itu</option>
+        <option value="Kucing itu">Kucing itu</option>
+        <option value="Murid itu">Murid itu</option>
+        <option value="Air itu">Air itu</option>
+      </select>
+
+      <select id="kataAdjektif">
+        <option value="cantik">cantik</option>
+        <option value="besar">besar</option>
+        <option value="comel">comel</option>
+        <option value="rajin">rajin</option>
+        <option value="panas">panas</option>
+      </select>
+
+      <button class="btn" onclick="binaAyat()">Bina Ayat</button>
+
+      <div class="sentence-output">
+        <p id="ayatTerbina">Ayat kamu akan muncul di sini.</p>
+      </div>
+    </div>
+
+    <!-- GAME 8 -->
+    <div class="game-box">
+      <h3>✅ 8. Betul atau Salah</h3>
+      <p id="tfSoalan">Klik mula untuk menjawab.</p>
+
+      <button class="tf-btn" onclick="jawabTF(true)">Betul</button>
+      <button class="tf-btn" onclick="jawabTF(false)">Salah</button>
+      <br>
+      <button class="btn btn-orange" onclick="mulaTF()">Mula / Seterusnya</button>
+
+      <p id="hasilTF" class="reward"></p>
+    </div>
+
+    <!-- GAME 9 -->
+    <div class="game-box">
+      <h3>🕵️ 9. Cari Kata Adjektif Dalam Ayat</h3>
+      <p>Taip kata adjektif yang terdapat dalam ayat.</p>
+
+      <p id="ayatCari">Kucing itu sangat comel.</p>
+      <input type="text" id="jawapanCari" placeholder="Taip jawapan">
+      <button class="btn" onclick="semakCari()">Semak</button>
+      <button class="btn btn-orange" onclick="soalanCariBaru()">Soalan Baru</button>
+
+      <p id="hasilCari" class="reward"></p>
+    </div>
+
+    <!-- GAME 10 -->
+    <div class="game-box">
+      <h3>🏆 10. Cabaran Pantas</h3>
+      <p>Pilih jenis bagi kata adjektif yang diberikan.</p>
+
+      <div class="sentence-output">
+        <p>Kata adjektif: <b id="kataPantas">manis</b></p>
+      </div>
+
+      <button class="choice-btn pantas" onclick="jawabPantas('warna')">Warna</button>
+      <button class="choice-btn pantas" onclick="jawabPantas('ukuran')">Ukuran</button>
+      <button class="choice-btn pantas" onclick="jawabPantas('perasaan')">Perasaan</button>
+      <button class="choice-btn pantas" onclick="jawabPantas('pancaindera')">Pancaindera</button>
+      <button class="choice-btn pantas" onclick="jawabPantas('cara')">Cara</button>
+
+      <p id="hasilPantas" class="reward"></p>
+      <button class="btn btn-orange" onclick="soalanPantasBaru()">Soalan Baru</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="latihan">
+  <h2>📝 Latihan Isi Tempat Kosong</h2>
+  <p>Isi tempat kosong dengan kata adjektif yang sesuai.</p>
+
+  <ol>
+    <li>Baju Amin berwarna <input id="l1" placeholder="contoh: merah">.</li>
+    <li>Rumah banglo itu sangat <input id="l2" placeholder="contoh: besar">.</li>
+    <li>Adik berasa <input id="l3" placeholder="contoh: gembira"> kerana mendapat hadiah.</li>
+    <li>Bunga melur itu berbau <input id="l4" placeholder="contoh: wangi">.</li>
+    <li>Kereta lumba itu bergerak dengan <input id="l5" placeholder="contoh: laju">.</li>
+  </ol>
+
+  <button class="btn" onclick="semakLatihan()">Semak Latihan</button>
+  <p id="hasilLatihan" class="reward"></p>
+</section>
+
+<section id="kuiz">
+  <h2>🧩 Kuiz Akhir Kata Adjektif</h2>
+  <p>Jawab semua soalan di bawah.</p>
+
+  <div class="score-box">
+    <p>1. Apakah kata adjektif dalam ayat “Bola itu bulat”?</p>
+    <label><input type="radio" name="q1" value="salah"> Bola</label><br>
+    <label><input type="radio" name="q1" value="betul"> Bulat</label><br>
+    <label><input type="radio" name="q1" value="salah"> Itu</label>
+
+    <p>2. Perkataan “merah” ialah kata adjektif jenis apa?</p>
+    <label><input type="radio" name="q2" value="betul"> Warna</label><br>
+    <label><input type="radio" name="q2" value="salah"> Perasaan</label><br>
+    <label><input type="radio" name="q2" value="salah"> Cara</label>
+
+    <p>3. Perkataan “sedih” ialah kata adjektif...</p>
+    <label><input type="radio" name="q3" value="salah"> Ukuran</label><br>
+    <label><input type="radio" name="q3" value="betul"> Perasaan</label><br>
+    <label><input type="radio" name="q3" value="salah"> Bentuk</label>
+
+    <p>4. Pilih kata adjektif pancaindera.</p>
+    <label><input type="radio" name="q4" value="salah"> Bulat</label><br>
+    <label><input type="radio" name="q4" value="betul"> Manis</label><br>
+    <label><input type="radio" name="q4" value="salah"> Dekat</label>
+
+    <p>5. Ayat yang menggunakan kata adjektif ialah...</p>
+    <label><input type="radio" name="q5" value="betul"> Rumah itu besar.</label><br>
+    <label><input type="radio" name="q5" value="salah"> Ali makan nasi.</label><br>
+    <label><input type="radio" name="q5" value="salah"> Siti membaca buku.</label>
+  </div>
+
+  <button class="btn btn-green" onclick="semakKuiz()">Hantar Kuiz</button>
+  <p id="hasilKuiz" class="reward"></p>
+</section>
+
+<footer>
+  <p>🌟 Laman Interaktif Kata Adjektif Tahun 4 🌟</p>
+  <p>Disediakan oleh Nur Afifah binti Che Norhisam</p>
+</footer>
+
+<script>
+  let saizTulisan = 18;
+
+  function ubahSaizTulisan(nilai) {
+    saizTulisan += nilai;
+    if (saizTulisan < 14) saizTulisan = 14;
+    if (saizTulisan > 28) saizTulisan = 28;
+    document.body.style.fontSize = saizTulisan + "px";
+  }
+
+  function bacaNota() {
+    hentiBacaan();
+    const teks = document.getElementById("teksNota").innerText;
+    const suara = new SpeechSynthesisUtterance(teks);
+    suara.lang = "ms-MY";
+    suara.rate = 0.9;
+    speechSynthesis.speak(suara);
+  }
+
+  function hentiBacaan() {
+    speechSynthesis.cancel();
+  }
+
+  /* GAME 1 */
+  let kadIndex = 0;
+  const soalanKad = [
+    { soalan: "Bunga ros itu sangat ______.", jawapan: "cantik" },
+    { soalan: "Beg sekolah Ali sangat ______.", jawapan: "berat" },
+    { soalan: "Air kopi itu masih ______.", jawapan: "panas" },
+    { soalan: "Adik berasa ______ kerana mendapat hadiah.", jawapan: "gembira" },
+    { soalan: "Bola itu berbentuk ______.", jawapan: "bulat" },
+    { soalan: "Kereta itu bergerak dengan ______.", jawapan: "laju" }
+  ];
+
+  function bukaKadMisteri() {
+    document.getElementById("kadSoalan").innerHTML = soalanKad[kadIndex].soalan;
+    document.getElementById("kadJawapan").innerHTML = "✅ Jawapan: <b>" + soalanKad[kadIndex].jawapan + "</b>";
+    kadIndex++;
+    if (kadIndex >= soalanKad.length) kadIndex = 0;
+  }
+
+  /* GAME 2 */
+  function pilihPerkataan(btn) {
+    btn.classList.toggle("selected");
+  }
+
+  function semakKlikAdjektif() {
+    let semua = document.querySelectorAll(".adjClick");
+    let betul = 0;
+    let salah = 0;
+
+    semua.forEach(btn => {
+      btn.classList.remove("wrong");
+      let dipilih = btn.classList.contains("selected");
+      let jawapanBetul = btn.dataset.betul === "true";
+
+      if (dipilih && jawapanBetul) betul++;
+      if (dipilih && !jawapanBetul) {
+        salah++;
+        btn.classList.add("wrong");
+      }
+    });
+
+    let mesej = "Kata adjektif betul dipilih: " + betul + "/5.";
+    if (betul === 5 && salah === 0) {
+      mesej += "<br>🌟 Hebat! Semua jawapan betul.";
+    } else {
+      mesej += "<br>😊 Cuba semak semula.";
+    }
+
+    document.getElementById("hasilKlikAdjektif").innerHTML = mesej;
+  }
+
+  /* GAME 3 */
+  function semakPadanan() {
+    let markah = 0;
+    if (document.getElementById("padan1").value === "warna") markah++;
+    if (document.getElementById("padan2").value === "ukuran") markah++;
+    if (document.getElementById("padan3").value === "perasaan") markah++;
+    if (document.getElementById("padan4").value === "bentuk") markah++;
+
+    document.getElementById("hasilPadanan").innerHTML =
+      markah === 4
+      ? "🌟 Markah: " + markah + "/4. Tahniah, semua betul!"
+      : "Markah: " + markah + "/4. Cuba lagi ya!";
+  }
+
+  /* GAME 4 */
+  let itemDiseret = null;
+
+  function mulaSeret(event) {
+    itemDiseret = event.target;
+  }
+
+  function benarLepas(event) {
+    event.preventDefault();
+  }
+
+  function lepasPerkataan(event) {
+    event.preventDefault();
+    if (itemDiseret) {
+      event.currentTarget.appendChild(itemDiseret);
+      itemDiseret = null;
+    }
+  }
+
+  function semakSeretLepas() {
+    let zones = document.querySelectorAll(".drop-zone");
+    let betul = 0;
+    let jumlah = 0;
+
+    zones.forEach(zone => {
+      let kategoriZone = zone.dataset.cat;
+      let items = zone.querySelectorAll(".drag-word");
+
+      items.forEach(item => {
+        jumlah++;
+        if (item.dataset.cat === kategoriZone) betul++;
+      });
+    });
+
+    let mesej = "Jawapan betul: " + betul + "/" + jumlah;
+    if (jumlah < 8) mesej += "<br>Seret semua perkataan dahulu.";
+    else if (betul === 8) mesej += "<br>🌟 Hebat! Semua betul.";
+    else mesej += "<br>😊 Ada perkataan yang belum betul.";
+
+    document.getElementById("hasilSeretLepas").innerHTML = mesej;
+  }
+
+  /* GAME 5 */
+  const pasanganMemory = [
+    { pasangan: 1, teks: "merah" },
+    { pasangan: 1, teks: "warna" },
+    { pasangan: 2, teks: "besar" },
+    { pasangan: 2, teks: "ukuran" },
+    { pasangan: 3, teks: "bulat" },
+    { pasangan: 3, teks: "bentuk" },
+    { pasangan: 4, teks: "sedih" },
+    { pasangan: 4, teks: "perasaan" },
+    { pasangan: 5, teks: "manis" },
+    { pasangan: 5, teks: "pancaindera" },
+    { pasangan: 6, teks: "laju" },
+    { pasangan: 6, teks: "cara" }
+  ];
+
+  let kadPertama = null;
+  let kunciMemory = false;
+  let jumlahPadan = 0;
+
+  function ciptaMemory() {
+    const board = document.getElementById("memoryBoard");
+    board.innerHTML = "";
+    document.getElementById("hasilMemory").innerHTML = "";
+    kadPertama = null;
+    kunciMemory = false;
+    jumlahPadan = 0;
+
+    let susunan = [...pasanganMemory].sort(() => Math.random() - 0.5);
+
+    susunan.forEach(item => {
+      let btn = document.createElement("button");
+      btn.className = "memory-card";
+      btn.innerHTML = "?";
+      btn.dataset.teks = item.teks;
+      btn.dataset.pasangan = item.pasangan;
+      btn.onclick = function() {
+        bukaMemory(btn);
+      };
+      board.appendChild(btn);
+    });
+  }
+
+  function bukaMemory(btn) {
+    if (kunciMemory || btn.classList.contains("matched") || btn === kadPertama) return;
+
+    btn.innerHTML = btn.dataset.teks;
+
+    if (!kadPertama) {
+      kadPertama = btn;
+      return;
+    }
+
+    if (kadPertama.dataset.pasangan === btn.dataset.pasangan) {
+      kadPertama.classList.add("matched");
+      btn.classList.add("matched");
+      jumlahPadan++;
+      kadPertama = null;
+
+      if (jumlahPadan === 6) {
+        document.getElementById("hasilMemory").innerHTML = "🌟 Tahniah! Semua pasangan berjaya dipadankan.";
+      }
+    } else {
+      kunciMemory = true;
+      setTimeout(() => {
+        kadPertama.innerHTML = "?";
+        btn.innerHTML = "?";
+        kadPertama = null;
+        kunciMemory = false;
+      }, 800);
+    }
+  }
+
+  /* GAME 6 */
+  const cabaran = [
+    { soalan: "Nyatakan satu kata adjektif warna.", jawapan: "Contoh: merah, biru, hijau." },
+    { soalan: "Bina ayat menggunakan kata adjektif 'besar'.", jawapan: "Contoh: Rumah itu besar." },
+    { soalan: "Apakah kata adjektif dalam ayat: Kucing itu comel?", jawapan: "Jawapan: comel." },
+    { soalan: "Nyatakan dua kata adjektif perasaan.", jawapan: "Contoh: gembira dan sedih." },
+    { soalan: "Lengkapkan ayat: Air itu sangat ______.", jawapan: "Contoh: panas atau sejuk." },
+    { soalan: "Apakah jenis kata adjektif bagi 'bulat'?", jawapan: "Jawapan: bentuk." }
+  ];
+
+  let cabaranSekarang = null;
+  let pusingan = 0;
+
+  function putarCabaran() {
+    pusingan += 720 + Math.floor(Math.random() * 360);
+    document.getElementById("roda").style.transform = "rotate(" + pusingan + "deg)";
+
+    let nombor = Math.floor(Math.random() * cabaran.length);
+    cabaranSekarang = cabaran[nombor];
+
+    document.getElementById("soalanCabaran").innerHTML = "🎡 Cabaran: " + cabaranSekarang.soalan;
+    document.getElementById("jawapanCabaran").innerHTML = "";
+  }
+
+  function lihatJawapanCabaran() {
+    if (!cabaranSekarang) {
+      document.getElementById("jawapanCabaran").innerHTML = "Sila putar roda dahulu.";
+    } else {
+      document.getElementById("jawapanCabaran").innerHTML = "✅ " + cabaranSekarang.jawapan;
+    }
+  }
+
+  /* GAME 7 */
+  function binaAyat() {
+    let kataNama = document.getElementById("kataNama").value;
+    let kataAdjektif = document.getElementById("kataAdjektif").value;
+    let ayat = kataNama + " " + kataAdjektif + ".";
+
+    document.getElementById("ayatTerbina").innerHTML =
+      "Ayat kamu: <b>" + ayat + "</b><br>🌟 Bagus! Kamu telah membina ayat dengan kata adjektif.";
+  }
+
+  /* GAME 8 */
+  const soalanTF = [
+    { soalan: "Perkataan 'cantik' ialah kata adjektif.", jawapan: true },
+    { soalan: "Perkataan 'makan' ialah kata adjektif.", jawapan: false },
+    { soalan: "'Merah' ialah kata adjektif warna.", jawapan: true },
+    { soalan: "'Sedih' ialah kata adjektif ukuran.", jawapan: false },
+    { soalan: "'Wangi' ialah kata adjektif pancaindera.", jawapan: true }
+  ];
+
+  let tfSekarang = null;
+
+  function mulaTF() {
+    let nombor = Math.floor(Math.random() * soalanTF.length);
+    tfSekarang = soalanTF[nombor];
+    document.getElementById("tfSoalan").innerHTML = tfSekarang.soalan;
+    document.getElementById("hasilTF").innerHTML = "";
+  }
+
+  function jawabTF(jawapanMurid) {
+    if (!tfSekarang) {
+      document.getElementById("hasilTF").innerHTML = "Klik mula dahulu.";
+      return;
+    }
+
+    if (jawapanMurid === tfSekarang.jawapan) {
+      document.getElementById("hasilTF").innerHTML = "✅ Betul! Syabas.";
+    } else {
+      document.getElementById("hasilTF").innerHTML = "❌ Belum tepat. Cuba lagi.";
+    }
+  }
+
+  /* GAME 9 */
+  const cariSet = [
+    { ayat: "Kucing itu sangat comel.", jawapan: "comel" },
+    { ayat: "Baju adik berwarna merah.", jawapan: "merah" },
+    { ayat: "Rumah itu besar.", jawapan: "besar" },
+    { ayat: "Bunga itu berbau wangi.", jawapan: "wangi" },
+    { ayat: "Ali berasa gembira.", jawapan: "gembira" }
+  ];
+
+  let cariIndex = 0;
+
+  function soalanCariBaru() {
+    cariIndex++;
+    if (cariIndex >= cariSet.length) cariIndex = 0;
+    document.getElementById("ayatCari").innerHTML = cariSet[cariIndex].ayat;
+    document.getElementById("jawapanCari").value = "";
+    document.getElementById("hasilCari").innerHTML = "";
+  }
+
+  function semakCari() {
+    let jawapan = document.getElementById("jawapanCari").value.trim().toLowerCase();
+    if (jawapan === cariSet[cariIndex].jawapan) {
+      document.getElementById("hasilCari").innerHTML = "✅ Betul! Kata adjektif ialah " + cariSet[cariIndex].jawapan + ".";
+    } else {
+      document.getElementById("hasilCari").innerHTML = "❌ Cuba lagi. Cari perkataan yang menerangkan sifat atau keadaan.";
+    }
+  }
+
+  /* GAME 10 */
+  const pantasSet = [
+    { kata: "manis", jenis: "pancaindera" },
+    { kata: "merah", jenis: "warna" },
+    { kata: "besar", jenis: "ukuran" },
+    { kata: "sedih", jenis: "perasaan" },
+    { kata: "laju", jenis: "cara" }
+  ];
+
+  let pantasSekarang = pantasSet[0];
+
+  function soalanPantasBaru() {
+    let nombor = Math.floor(Math.random() * pantasSet.length);
+    pantasSekarang = pantasSet[nombor];
+    document.getElementById("kataPantas").innerHTML = pantasSekarang.kata;
+    document.getElementById("hasilPantas").innerHTML = "";
+  }
+
+  function jawabPantas(jenis) {
+    if (jenis === pantasSekarang.jenis) {
+      document.getElementById("hasilPantas").innerHTML = "✅ Betul! " + pantasSekarang.kata + " ialah kata adjektif " + pantasSekarang.jenis + ".";
+    } else {
+      document.getElementById("hasilPantas").innerHTML = "❌ Belum tepat. Cuba pilih jenis lain.";
+    }
+  }
+
+  /* LATIHAN */
+  function semakLatihan() {
+    let markah = 0;
+
+    const j1 = document.getElementById("l1").value.trim().toLowerCase();
+    const j2 = document.getElementById("l2").value.trim().toLowerCase();
+    const j3 = document.getElementById("l3").value.trim().toLowerCase();
+    const j4 = document.getElementById("l4").value.trim().toLowerCase();
+    const j5 = document.getElementById("l5").value.trim().toLowerCase();
+
+    const warna = ["merah", "biru", "kuning", "hijau", "putih", "hitam"];
+    const ukuran = ["besar", "kecil", "tinggi", "rendah", "panjang", "pendek"];
+    const perasaan = ["gembira", "sedih", "takut", "marah"];
+    const pancaindera = ["wangi", "busuk", "manis", "masin", "pahit"];
+    const cara = ["laju", "perlahan", "cepat", "lambat"];
+
+    if (warna.includes(j1)) markah++;
+    if (ukuran.includes(j2)) markah++;
+    if (perasaan.includes(j3)) markah++;
+    if (pancaindera.includes(j4)) markah++;
+    if (cara.includes(j5)) markah++;
+
+    document.getElementById("hasilLatihan").innerHTML =
+      "Markah latihan kamu: " + markah + "/5" +
+      (markah === 5 ? "<br>🌟 Cemerlang!" : "<br>😊 Cuba baiki jawapan yang belum tepat.");
+  }
+
+  /* KUIZ */
+  function semakKuiz() {
+    let markah = 0;
+    let jumlah = 5;
+
+    for (let i = 1; i <= jumlah; i++) {
+      let jawapan = document.querySelector('input[name="q' + i + '"]:checked');
+      if (jawapan && jawapan.value === "betul") {
+        markah++;
+      }
+    }
+
+    let mesej = "Markah kuiz kamu: " + markah + "/" + jumlah + ".";
+
+    if (markah === 5) {
+      mesej += "<br>🌟 Tahniah! Kamu sangat memahami kata adjektif.";
+    } else if (markah >= 3) {
+      mesej += "<br>👍 Bagus! Teruskan usaha.";
+    } else {
+      mesej += "<br>😊 Jangan putus asa. Baca nota dan cuba lagi.";
+    }
+
+    document.getElementById("hasilKuiz").innerHTML = mesej;
+  }
+
+  window.addEventListener("load", function() {
+    ciptaMemory();
+    mulaTF();
+    soalanPantasBaru();
+  });
+</script>
+
+</body>
+</html>
